@@ -31,7 +31,7 @@ jobs:
       - run: pyinstaller --clean --noconfirm arpscout.spec
       - name: Create SHA256 checksum
         shell: bash
-        run: python -c "import hashlib,pathlib; p=pathlib.Path('${{ matrix.executable }}'); pathlib.Path(str(p)+'.sha256').write_text(hashlib.sha256(p.read_bytes()).hexdigest()+'  '+p.name+'\n')"
+        run: python -c "import hashlib,pathlib; p=pathlib.Path('dist/${{ matrix.executable }}'); pathlib.Path(str(p)+'.sha256').write_text(hashlib.sha256(p.read_bytes()).hexdigest()+'  '+p.name+'\n')"
       - uses: actions/upload-artifact@v4
         with:
           name: ${{ matrix.artifact }}
