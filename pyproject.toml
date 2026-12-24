@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "arpscout"
 version = "0.1.0"
-description = "Authorized cross-platform ARP host discovery"
+description = "面向授权 IPv4 网段的跨平台 ARP 主机探测工具"
 requires-python = ">=3.10"
 dependencies = ["psutil>=5.9"]
 

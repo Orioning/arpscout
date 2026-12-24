@@ -1,4 +1,14 @@
-# Changelog
+# 更新日志
 
-## 0.1.0
-- Initial implementation of interface listing, scope validation, active scan, passive sniff, audit logging, JSON/CSV output, vendor lookup, anomaly flags, and result diff.
+本项目的重要变更记录于此。
+
+## 0.1.0 — 首个版本
+
+- 支持列出网卡及 IPv4 地址、掩码和 MAC 地址。
+- 支持目标解析、强制授权范围校验和排除列表。
+- 支持 Linux 原始套接字主动 ARP 探测及被动监听。
+- 支持 Windows `SendARP` 主动探测。
+- 支持终端表格、JSON、CSV 输出及 CSV 公式起始字符转义。
+- 支持离线 OUI 厂商查询、随机化 MAC、IP 冲突和疑似代理 ARP 标记。
+- 支持 JSON 结果对比、JSONL 审计日志。
+- 提供 Linux x86-64 和 Windows x86-64 可执行文件及 SHA-256 校验值。

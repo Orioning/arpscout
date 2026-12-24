@@ -1,5 +1,13 @@
-# Security
+# 安全策略
 
-Report vulnerabilities privately to the maintainers. Do not include live network data or sensitive scan results in public reports.
+## 授权使用
 
-ArpScout is intended only for authorized network testing. Scope files and audit logs are mandatory safeguards, not substitutes for written authorization.
+ArpScout 仅用于已经取得书面授权的网络测试。范围文件和审计日志用于降低误操作风险，不能替代授权。扫描结果、范围文件和审计日志均可能包含敏感资产信息，请限制访问并按项目要求保存和销毁。
+
+## 漏洞报告
+
+如发现可能影响 ArpScout 用户的安全问题，请通过 GitHub 私下联系仓库维护者；在确认修复前，请勿公开披露可用于攻击他人的细节。报告中不要附带真实网段、扫描结果、凭证或其他敏感数据。
+
+## 安全边界
+
+ArpScout 的范围校验只针对工具实际解析到的 IPv4 目标，不能证明操作者拥有目标网络的访问授权，也不能防止用户修改代码、绕开限制或通过其他工具发包。使用者仍须自行取得并遵守有效授权。

@@ -1,2 +1,2 @@
-# Replace with your written-authorized IPv4 scope
+# 示例范围；请替换为书面授权明确包含的 IPv4 地址或网段
 192.168.1.0/24

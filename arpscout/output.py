@@ -14,9 +14,9 @@ def escape_csv(value: object) -> str:
 
 def print_table(hosts: list[Host]) -> None:
     if not hosts:
-        print("No live hosts found.")
+        print("未发现存活主机。")
         return
-    rows = [["IP", "MAC", "Vendor", "RTT(ms)", "Source", "Flags"]]
+    rows = [["IP 地址", "MAC 地址", "厂商", "时延(ms)", "来源", "标记"]]
     for host in hosts:
         rows.append([host.ip, host.mac, host.vendor or "", str(host.rtt_ms or ""), host.source, ",".join(host.flags)])
     widths = [max(len(row[i]) for row in rows) for i in range(len(rows[0]))]
