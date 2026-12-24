@@ -33,7 +33,7 @@ jobs:
         run: python -c "import subprocess; subprocess.run([r'dist/${{ matrix.executable }}', '--help'], check=True, stdout=subprocess.DEVNULL)"
       - name: Create SHA256 checksum
         shell: bash
-        run: python -c "import hashlib,pathlib; p=pathlib.Path('dist/${{ matrix.executable }}'); pathlib.Path(str(p)+'.sha256').write_text(hashlib.sha256(p.read_bytes()).hexdigest()+'  '+p.name+'\n')"
+        run: python -c "import hashlib,pathlib; p=pathlib.Path('dist/${{ matrix.executable }}'); pathlib.Path(str(p)+'.sha256').write_bytes((hashlib.sha256(p.read_bytes()).hexdigest()+'  '+p.name+'\n').encode())"
       - uses: actions/upload-artifact@v4
         with:
           name: ${{ matrix.artifact }}
