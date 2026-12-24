@@ -1,0 +1,10 @@
+*.json
+*.csv
+!arpscout/data/oui.csv
+arpscout-audit.jsonl
+__pycache__/
+*.pyc
+.venv/
+dist/
+build/
+*.spec

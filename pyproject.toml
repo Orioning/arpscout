@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arpscout"
+version = "0.1.0"
+description = "Authorized cross-platform ARP host discovery"
+requires-python = ">=3.10"
+dependencies = ["psutil>=5.9"]
+
+[project.scripts]
+arpscout = "arpscout.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["arpscout*"]
+
+[tool.setuptools.package-data]
+arpscout = ["data/*.csv"]

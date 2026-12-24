@@ -1,0 +1,2 @@
+# Replace with your written-authorized IPv4 scope
+192.168.1.0/24
